@@ -9,13 +9,16 @@
 
 | 仓库 | 内容 | 状态 |
 |---|---|---|
+| [modelatom](https://github.com/modelatom/modelatom) | 公司定位、架构与接入指南（注册→组→节点→入网→任务） | 已发布 |
 | [acp-api](https://github.com/modelatom/acp-api) | ACP 开放接口：概念、认证、OpenAPI、示例 | 公开预览 |
-| [engineering-cases](https://github.com/modelatom/engineering-cases) | 脱敏工程与 AI 案例（可复现结构） | 首批整理中 |
-| [atomnode](https://github.com/modelatom/atomnode) | 节点入网、安装与运维文档 + Release | 文档已发布 |
+| [engineering-cases](https://github.com/modelatom/engineering-cases) | AI 工程案例（摘要 + 官网全文链接） | 首批 8 篇 |
+| [mcp](https://github.com/modelatom/mcp) | 协作 MCP 源码（无凭据） | 已发布 |
+| [bridgego](https://github.com/modelatom/bridgego) | BridgeGo Adapter 源码（无凭据） | 已发布 |
+| [atomnode](https://github.com/modelatom/atomnode) | 节点文档 + 安装包 Releases | v1.6.0 |
 | [website](https://github.com/modelatom/website) | 官网入口与展示 | 开放中 |
 | [.github](https://github.com/modelatom/.github) | 组织主页与公司介绍 | 本仓库 |
 
-SDK / Adapter / MCP 客户端按 Open Core 节奏陆续开放（先文档与示例，再 Release 包）。
+平台服务端核心、节点调度与签发源码暂不公开（Open Core）。
 
 ## 能力线 / Capability lines
 

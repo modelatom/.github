@@ -15,9 +15,12 @@
 
 | 仓库 | 内容 |
 |---|---|
+| [modelatom](https://github.com/modelatom/modelatom) | 公司定位、架构与接入指南 |
 | [acp-api](https://github.com/modelatom/acp-api) | ACP 开放接口文档与 OpenAPI（公开预览） |
-| [engineering-cases](https://github.com/modelatom/engineering-cases) | 脱敏工程 / AI 案例（可复现） |
-| [atomnode](https://github.com/modelatom/atomnode) | AtomNode 节点文档与安装包 Release |
+| [engineering-cases](https://github.com/modelatom/engineering-cases) | AI 工程案例（摘要 + 官网链接） |
+| [mcp](https://github.com/modelatom/mcp) | 协作 MCP 源码 |
+| [bridgego](https://github.com/modelatom/bridgego) | BridgeGo Adapter 源码 |
+| [atomnode](https://github.com/modelatom/atomnode) | AtomNode 节点文档与安装包 Releases |
 | [website](https://github.com/modelatom/website) | 官网入口 |
 
 > 本组织按 Open Core 节奏公开内容：文档、示例、SDK / Adapter / MCP 与精选案例先行；平台服务端核心、节点调度与签发、客户数据不进入公开仓库。
