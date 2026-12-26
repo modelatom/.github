@@ -1,9 +1,14 @@
-# 上海触浪智能科技有限公司 · ModelAtom
+<p align="center"><img src="./banner.webp" width="100%" alt="触浪智能 · CAE 仿真、平台开发与工程知识"></p>
 
-> CAE 仿真、工程软件二次开发、能力网络编排与工程知识工程化。
-> Engineering simulation, CAD/CAE tooling, capability orchestration and engineering knowledge.
+<h1 align="center">上海触浪智能 · ModelAtom</h1>
 
-成立于 2019 年，专注把工程问题转化为可计算、可复用的模型与流程。本组织存放对外公开的工具、示例与技术说明；交付项目的客户数据与工艺参数不在公开仓库中出现。
+<p align="center"><b>CAE 仿真交付 ｜ 能力网络平台 ｜ AI 与知识工程</b><br>把工程问题变成可计算、可复现、可复用的模型与流程 · 成立于 2019 · 上海</p>
+
+> 本组织存放对外公开的工具、示例与技术说明；交付项目的客户数据与工艺参数不在公开仓库中出现。
+>
+> **我们能干什么**：五类 CAE 仿真交付与二次开发 ｜ 把算力与工具接成一张网的能力网络平台 ｜ 工程 Agent、ROM 与知识图谱（12 个公开 AI 案例）。
+>
+> **从这里开始**：[公司介绍](https://github.com/modelatom/.github/blob/main/COMPANY.md) · [架构与接入指南](https://github.com/modelatom/modelatom) · [ACP API](https://github.com/modelatom/acp-api) · [案例](https://github.com/modelatom/engineering-cases) · [官网](https://console.modelatom.cn)
 
 ## 公开仓库 / Public repositories
 
