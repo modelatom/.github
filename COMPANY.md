@@ -59,7 +59,7 @@
 | 官网 | https://121.43.119.89:8453/ （全站 HTTPS，证书由平台内部 CA 下发；域名 modelatom.cn 备案中） |
 | 联系邮箱 | wangwen@shmodeltwins.com |
 | 联系电话 | 186 1835 5862 |
-| GitHub | https://github.com/modelatom （组织已建，代码暂不公开） |
+| GitHub | https://github.com/modelatom （组织已建，公开文档 / 接口 / 案例仓库已上线：acp-api · engineering-cases · atomnode） |
 
 **一句话定位**：把工程问题变成可计算、可复现、可复用的模型与流程。
 

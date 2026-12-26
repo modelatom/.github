@@ -11,4 +11,13 @@
 
 **联系**：wangwen@shmodeltwins.com ｜ 186 1835 5862 ｜ 上海市嘉定区叶城路 925 号 B 区 4 幢 J2223 室
 
-> 本组织当前仅发布文档，代码与交付物暂不公开。
+## 公开仓库
+
+| 仓库 | 内容 |
+|---|---|
+| [acp-api](https://github.com/modelatom/acp-api) | ACP 开放接口文档与 OpenAPI（公开预览） |
+| [engineering-cases](https://github.com/modelatom/engineering-cases) | 脱敏工程 / AI 案例（可复现） |
+| [atomnode](https://github.com/modelatom/atomnode) | AtomNode 节点文档与安装包 Release |
+| [website](https://github.com/modelatom/website) | 官网入口 |
+
+> 本组织按 Open Core 节奏公开内容：文档、示例、SDK / Adapter / MCP 与精选案例先行；平台服务端核心、节点调度与签发、客户数据不进入公开仓库。
